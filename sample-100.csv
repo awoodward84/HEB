@@ -1,0 +1,115 @@
+playerName,playerHandicap,courseName,courseCity,courseState,coursePar,score,datePlayed
+John Smith,12.5,Pine Valley,Dallas,TX,72,85,2024-05-10
+Jane Doe,8.3,Augusta National,Augusta,GA,72,78,2024-05-11
+Bob Johnson,15,St Andrews,St Andrews,SCT,70,92,2024-06-01
+Alice Brown,10,Pebble Beach,Monterey,CA,72,81,2024-06-05
+Mike Davis,5.2,Bethpage Black,Farmingdale,NY,71,76,2024-07-04
+Sarah Lee,18.0,The Ocean Course,Kiawah Island,SC,72,93,2024-07-15
+Chris Miller,6.1,Bandon Dunes,Bandon,OR,71,78,2024-07-16
+Emily Chen,22.0,Harbour Town,Hilton Head,SC,71,95,2024-07-17
+Kevin Garcia,9.7,Shadow Creek,Las Vegas,NV,72,83,2024-07-18
+Olivia Wilson,14.0,Whistling Straits,Kohler,WI,72,85,2024-07-19
+John Smith,12.5,Bandon Dunes,Bandon,OR,71,83,2024-07-20
+Jane Doe,8.3,Pine Valley,Dallas,TX,72,82,2024-07-21
+Bob Johnson,15.0,Shadow Creek,Las Vegas,NV,72,88,2024-07-22
+Alice Brown,10.0,The Ocean Course,Kiawah Island,SC,72,80,2024-07-23
+Mike Davis,5.2,Harbour Town,Hilton Head,SC,71,74,2024-07-24
+Sarah Lee,18.0,St Andrews,St Andrews,SCT,70,90,2024-07-25
+Chris Miller,6.1,Augusta National,Augusta,GA,72,75,2024-07-26
+Emily Chen,22.0,Pebble Beach,Monterey,CA,72,96,2024-07-27
+Kevin Garcia,9.7,Bethpage Black,Farmingdale,NY,71,81,2024-07-28
+Olivia Wilson,14.0,Augusta National,Augusta,GA,72,85,2024-07-29
+John Smith,12.5,Shadow Creek,Las Vegas,NV,72,84,2024-07-30
+Sarah Lee,18.0,Harbour Town,Hilton Head,SC,71,91,2024-07-31
+Mike Davis,5.2,Whistling Straits,Kohler,WI,72,78,2024-08-01
+Kevin Garcia,9.7,The Ocean Course,Kiawah Island,SC,72,80,2024-08-02
+Jane Doe,8.3,Bethpage Black,Farmingdale,NY,71,80,2024-08-03
+Bob Johnson,15.0,Bandon Dunes,Bandon,OR,71,87,2024-08-04
+Daniel White,25.0,TPC Sawgrass,Ponte Vedra Beach,FL,72,100,2024-08-05
+Linda Green,16.5,Royal County Down,Newcastle,UK,71,90,2024-08-06
+Sam Miller,7.8,Merion Golf Club,Ardmore,PA,70,78,2024-08-07
+Jessica Hall,11.2,Cypress Point Club,Pebble Beach,CA,72,84,2024-08-08
+John Smith,12.5,Augusta National,Augusta,GA,72,85,2024-08-09
+Jane Doe,8.3,TPC Sawgrass,Ponte Vedra Beach,FL,72,80,2024-08-10
+Bob Johnson,15.0,Royal County Down,Newcastle,UK,71,89,2024-08-11
+Alice Brown,10.0,Merion Golf Club,Ardmore,PA,70,82,2024-08-12
+Mike Davis,5.2,Cypress Point Club,Pebble Beach,CA,72,78,2024-08-13
+Sarah Lee,18.0,Pine Valley,Dallas,TX,72,92,2024-08-14
+Chris Miller,6.1,St Andrews,St Andrews,SCT,70,76,2024-08-15
+Emily Chen,22.0,Bethpage Black,Farmingdale,NY,71,97,2024-08-16
+Kevin Garcia,9.7,Harbour Town,Hilton Head,SC,71,80,2024-08-17
+Olivia Wilson,14.0,The Ocean Course,Kiawah Island,SC,72,88,2024-08-18
+Daniel White,25.0,Bandon Dunes,Bandon,OR,71,98,2024-08-19
+Linda Green,16.5,Shadow Creek,Las Vegas,NV,72,91,2024-08-20
+Sam Miller,7.8,Whistling Straits,Kohler,WI,72,79,2024-08-21
+Jessica Hall,11.2,Augusta National,Augusta,GA,72,83,2024-08-22
+John Smith,12.5,Merion Golf Club,Ardmore,PA,70,84,2024-08-23
+Jane Doe,8.3,Cypress Point Club,Pebble Beach,CA,72,80,2024-08-24
+Bob Johnson,15.0,TPC Sawgrass,Ponte Vedra Beach,FL,72,86,2024-08-25
+Alice Brown,10.0,Royal County Down,Newcastle,UK,71,82,2024-08-26
+Mike Davis,5.2,Pine Valley,Dallas,TX,72,75,2024-08-27
+Sarah Lee,18.0,Bethpage Black,Farmingdale,NY,71,94,2024-08-28
+Chris Miller,6.1,The Ocean Course,Kiawah Island,SC,72,78,2024-08-29
+Emily Chen,22.0,St Andrews,St Andrews,SCT,70,95,2024-08-30
+Kevin Garcia,9.7,Bandon Dunes,Bandon,OR,71,80,2024-08-31
+Olivia Wilson,14.0,Harbour Town,Hilton Head,SC,71,86,2024-09-01
+Daniel White,25.0,Shadow Creek,Las Vegas,NV,72,99,2024-09-02
+Linda Green,16.5,Whistling Straits,Kohler,WI,72,90,2024-09-03
+Sam Miller,7.8,Augusta National,Augusta,GA,72,80,2024-09-04
+Jessica Hall,11.2,Pine Valley,Dallas,TX,72,85,2024-09-05
+John Smith,12.5,Cypress Point Club,Pebble Beach,CA,72,83,2024-09-06
+Jane Doe,8.3,Merion Golf Club,Ardmore,PA,70,78,2024-09-07
+Bob Johnson,15.0,Bethpage Black,Farmingdale,NY,71,88,2024-09-08
+Alice Brown,10.0,Whistling Straits,Kohler,WI,72,83,2024-09-09
+Mike Davis,5.2,Royal County Down,Newcastle,UK,71,74,2024-09-10
+Sarah Lee,18.0,TPC Sawgrass,Ponte Vedra Beach,FL,72,92,2024-09-11
+Chris Miller,6.1,Pine Valley,Dallas,TX,72,77,2024-09-12
+Emily Chen,22.0,The Ocean Course,Kiawah Island,SC,72,95,2024-09-13
+Kevin Garcia,9.7,St Andrews,St Andrews,SCT,70,81,2024-09-14
+Olivia Wilson,14.0,Bandon Dunes,Bandon,OR,71,86,2024-09-15
+Daniel White,25.0,Harbour Town,Hilton Head,SC,71,96,2024-09-16
+Linda Green,16.5,Augusta National,Augusta,GA,72,89,2024-09-17
+Sam Miller,7.8,Shadow Creek,Las Vegas,NV,72,79,2024-09-18
+Jessica Hall,11.2,Bethpage Black,Farmingdale,NY,71,84,2024-09-19
+John Smith,12.5,Whistling Straits,Kohler,WI,72,85,2024-09-20
+Jane Doe,8.3,St Andrews,St Andrews,SCT,70,78,2024-09-21
+Bob Johnson,15.0,Pebble Beach,Monterey,CA,72,90,2024-09-22
+Alice Brown,10.0,TPC Sawgrass,Ponte Vedra Beach,FL,72,83,2024-09-23
+Mike Davis,5.2,Bandon Dunes,Bandon,OR,71,75,2024-09-24
+Sarah Lee,18.0,Merion Golf Club,Ardmore,PA,70,89,2024-09-25
+Chris Miller,6.1,Cypress Point Club,Pebble Beach,CA,72,79,2024-09-26
+Emily Chen,22.0,Pine Valley,Dallas,TX,72,94,2024-09-27
+Kevin Garcia,9.7,Royal County Down,Newcastle,UK,71,81,2024-09-28
+Olivia Wilson,14.0,Shadow Creek,Las Vegas,NV,72,86,2024-09-29
+Daniel White,25.0,Augusta National,Augusta,GA,72,98,2024-09-30
+Linda Green,16.5,The Ocean Course,Kiawah Island,SC,72,89,2024-10-01
+Sam Miller,7.8,Bethpage Black,Farmingdale,NY,71,78,2024-10-02
+Jessica Hall,11.2,St Andrews,St Andrews,SCT,70,83,2024-10-03
+John Smith,12.5,TPC Sawgrass,Ponte Vedra Beach,FL,72,85,2024-10-04
+Jane Doe,8.3,Pine Valley,Dallas,TX,72,80,2024-10-05
+Bob Johnson,15.0,Royal County Down,Newcastle,UK,71,89,2024-10-06
+Alice Brown,10.0,Bandon Dunes,Bandon,OR,71,82,2024-10-07
+Mike Davis,5.2,Merion Golf Club,Ardmore,PA,70,74,2024-10-08
+Sarah Lee,18.0,Harbour Town,Hilton Head,SC,71,90,2024-10-09
+Chris Miller,6.1,Cypress Point Club,Pebble Beach,CA,72,77,2024-10-10
+Emily Chen,22.0,Shadow Creek,Las Vegas,NV,72,95,2024-10-11
+Kevin Garcia,9.7,Whistling Straits,Kohler,WI,72,81,2024-10-12
+Olivia Wilson,14.0,Augusta National,Augusta,GA,72,87,2024-10-13
+Daniel White,25.0,St Andrews,St Andrews,SCT,70,95,2024-10-14
+Linda Green,16.5,Pebble Beach,Monterey,CA,72,90,2024-10-15
+Sam Miller,7.8,The Ocean Course,Kiawah Island,SC,72,79,2024-10-16
+Jessica Hall,11.2,Pine Valley,Dallas,TX,72,85,2024-10-17
+John Smith,12.5,Bethpage Black,Farmingdale,NY,71,84,2024-10-18
+Jane Doe,8.3,Shadow Creek,Las Vegas,NV,72,80,2024-10-19
+Bob Johnson,15.0,Whistling Straits,Kohler,WI,72,89,2024-10-20
+Alice Brown,10.0,Augusta National,Augusta,GA,72,82,2024-10-21
+Mike Davis,5.2,Harbour Town,Hilton Head,SC,71,75,2024-10-22
+Sarah Lee,18.0,Royal County Down,Newcastle,UK,71,92,2024-10-23
+Chris Miller,6.1,Bandon Dunes,Bandon,OR,71,77,2024-10-24
+Emily Chen,22.0,Merion Golf Club,Ardmore,PA,70,94,2024-10-25
+Kevin Garcia,9.7,TPC Sawgrass,Ponte Vedra Beach,FL,72,81,2024-10-26
+Olivia Wilson,14.0,Cypress Point Club,Pebble Beach,CA,72,87,2024-10-27
+Daniel White,25.0,Pine Valley,Dallas,TX,72,98,2024-10-28
+Linda Green,16.5,Bethpage Black,Farmingdale,NY,71,88,2024-10-29
+Sam Miller,7.8,St Andrews,St Andrews,SCT,70,78,2024-10-30
+Jessica Hall,11.2,The Ocean Course,Kiawah Island,SC,72,84,2024-10-31

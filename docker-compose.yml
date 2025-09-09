@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  golf-db:
+    image: postgres:15
+    container_name: golf-db
+    restart: unless-stopped
+    environment:
+      # These environment variables configure the PostgreSQL database.
+      - POSTGRES_USER=andrew
+      - POSTGRES_PASSWORD=golfer
+      - POSTGRES_DB=golf
+    ports:
+      # This maps the container's port 5432 to your local machine's port 5432.
+      - "5431:5432"
+    volumes:
+      # This creates a persistent volume for the database data.
+      - golf-db-data:/var/lib/postgresql/data
+      # Mount the init.sql file to create the database schema
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+      # Mount the seed.sql file to populate the tables with data
+      - ./database/seed.sql:/docker-entrypoint-initdb.d/seed.sql
+
+  golf-backend:
+    build: ./backend # Tells Docker Compose to build the image from the Dockerfile in the 'backend' directory.
+    container_name: golf-backend
+    ports:
+      - "8080:8080" # Maps the backend's port 8080 to your local machine.
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker # You can set an active profile here.
+    depends_on:
+      - golf-db # Ensures the database container starts before the backend.
+
+  golf-frontend:
+    build: ./frontend # Builds the image from the Dockerfile in the 'frontend' directory.
+    container_name: golf-frontend
+    ports:
+      - "3000:3000" # Maps the frontend's port to your local machine.
+    environment:
+      # This tells your React app where to find the backend API.
+      - REACT_APP_BACKEND_URL=http://golf-backend:8080
+    depends_on:
+      - golf-backend # Ensures the backend starts before the frontend.
+volumes:
+  # The volume is defined here.
+  golf-db-data:
